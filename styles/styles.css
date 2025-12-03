@@ -1,0 +1,192 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+}
+
+/* HEADER */
+.header {
+    width: 100%;
+    height: 80px;
+    background: #ffffff;
+    padding: 0 40px;
+
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-size: 40px;
+    color: purple;
+}
+
+/* NAVIGATION */
+.nav ul {
+    list-style: none;
+
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+
+    gap: 35px;
+}
+
+.nav li {
+    font-size: 16px;
+}
+
+/* BURGER MENU (CSS ONLY) */
+.burger-checkbox {
+    display: none;
+}
+
+.burger-icon {
+    width: 35px;
+    height: 25px;
+    cursor: pointer;
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.burger-icon span {
+    display: block;
+    width: 100%;
+    height: 4px;
+    background: #000;
+}
+
+/* HERO */
+.hero {
+    width: 100%;
+    height: 84px;
+    overflow: hidden;
+    position: relative;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+}
+
+.hero-text {
+    position: absolute;
+    text-align: center;
+    color: white;
+    width: 100%;
+    top: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-text h1 {
+    font-size: 28px;
+}
+
+.hero-text p {
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* SERVICES */
+.services-title {
+    padding: 60px 110px;
+}
+
+.services-container {
+    padding: 0 110px 60px;
+
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.service-box {
+    width: 300px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+}
+
+.service-box img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* RESPONSIVE --------------------------- */
+@media (max-width: 650px) {
+
+    .burger-icon {
+        display: flex;
+    }
+
+    .nav {
+        display: none;
+        position: absolute;
+        right: 0;
+        top: 80px;
+        background: white;
+        width: 200px;
+        padding: 20px;
+        flex-direction: column;
+        gap: 20px;
+        border-left: 1px solid #ddd;
+    }
+
+    /* Show nav when burger checked */
+    .burger-checkbox:checked ~ .nav {
+        display: flex;
+    }
+
+    .services-container {
+        padding: 0 30px 40px;
+    }
+
+    .service-box {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    /* Hide description text on small screens */
+    .service-box p {
+        display: none;
+    }
+
+    .hero-text h1 {
+        font-size: 20px;
+    }
+
+}
